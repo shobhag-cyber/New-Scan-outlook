@@ -1,0 +1,18 @@
+{
+  "mailbox_name": "",
+  "folder_name": "Inbox",
+  "subject_keywords": [
+    "OGG-PRD-ORA-running",
+    "OGG-PRD-PG-running",
+    "OGG-TST-ORA-running",
+    "OGG-TST-PG-running"
+  ],
+  "hours_back": 48,
+  "max_emails": 100,
+  "lag_threshold_seconds": 10,
+  "send_summary_email": false,
+  "summary_mail_to": "your.email@company.com",
+  "summary_mail_cc": "",
+  "summary_subject": "OGG_ORA_PG_Mails – Summary",
+  "output_dir": "output"
+}
